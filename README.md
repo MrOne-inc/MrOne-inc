@@ -31,5 +31,5 @@ A passionate, results-driven software engineer from Tanzania, building mobile an
   <a href="https://www.youtube.com/channel/UCAknavwZzEb64vH59CUrd9Q"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="35" alt="YouTube" /></a>
   <a href="https://www.linkedin.com/in/medrickmeshack"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn" /></a>
   <a href="https://wa.me/255744560852"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="35" alt="WhatsApp" /></a>
-  <a href="mailto:WEKA-EMAIL-YAKO@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email" /></a>
+  <a href="mailto:info@mrone.cotz"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email" /></a>
 </p>
